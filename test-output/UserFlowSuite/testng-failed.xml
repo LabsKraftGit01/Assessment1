@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [UserFlowSuite]">
+  <test thread-count="5" name="UserFlowTests(failed)">
+    <classes>
+      <class name="com.itcinfotech.Pages.Login">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="loginTest"/>
+        </methods>
+      </class> <!-- com.itcinfotech.Pages.Login -->
+      <class name="com.itcinfotech.Pages.Register">
+        <methods>
+          <include name="loginTest"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.itcinfotech.Pages.Register -->
+    </classes>
+  </test> <!-- UserFlowTests(failed) -->
+</suite> <!-- Failed suite [UserFlowSuite] -->

@@ -1,0 +1,8 @@
+<suite name="UserFlowSuite">
+  <test name="UserFlowTests">
+    <classes>
+      <class name="com.itcinfotech.Pages.Register"/>
+      <class name="com.itcinfotech.Pages.Login"/>
+    </classes>
+  </test>
+</suite>
